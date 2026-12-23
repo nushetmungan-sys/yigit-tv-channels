@@ -1,0 +1,142 @@
+[
+  {
+    "id": "now",
+    "name": "NOW",
+    "resolutions": [
+      720,
+      480,
+      360
+    ],
+    "status": "playlist_ok"
+  },
+  {
+    "id": "tv8",
+    "name": "TV8",
+    "resolutions": [],
+    "status": "source_page_ok"
+  },
+  {
+    "id": "minika-cocuk",
+    "name": "Minika Çocuk",
+    "resolutions": [
+      720,
+      480,
+      360
+    ],
+    "status": "playlist_ok"
+  },
+  {
+    "id": "minika-go",
+    "name": "Minika GO",
+    "resolutions": [
+      720,
+      480,
+      360
+    ],
+    "status": "playlist_ok"
+  },
+  {
+    "id": "trt-diyanet-cocuk",
+    "name": "TRT Diyanet Çocuk",
+    "resolutions": [
+      1440,
+      1080,
+      720,
+      480,
+      360
+    ],
+    "status": "playlist_ok"
+  },
+  {
+    "id": "trt-cocuk",
+    "name": "TRT Çocuk",
+    "resolutions": [
+      1440,
+      1080,
+      720,
+      480,
+      360
+    ],
+    "status": "playlist_ok"
+  },
+  {
+    "id": "trt1",
+    "name": "TRT 1",
+    "resolutions": [
+      1440,
+      1080,
+      720,
+      480,
+      360
+    ],
+    "status": "playlist_ok"
+  },
+  {
+    "id": "atv",
+    "name": "ATV",
+    "resolutions": [
+      1080,
+      720,
+      480,
+      360
+    ],
+    "status": "playlist_ok"
+  },
+  {
+    "id": "kanald",
+    "name": "Kanal D",
+    "resolutions": [
+      1080,
+      720,
+      480,
+      360
+    ],
+    "status": "playlist_ok"
+  },
+  {
+    "id": "showtv",
+    "name": "Show TV",
+    "resolutions": [
+      1080,
+      720,
+      480,
+      360
+    ],
+    "status": "playlist_ok"
+  },
+  {
+    "id": "startv",
+    "name": "Star TV",
+    "resolutions": [],
+    "status": "playlist_ok"
+  },
+  {
+    "id": "trt-haber",
+    "name": "TRT Haber",
+    "resolutions": [
+      1440,
+      1080,
+      720,
+      480,
+      360
+    ],
+    "status": "playlist_ok"
+  },
+  {
+    "id": "cnn-turk",
+    "name": "CNN Türk",
+    "resolutions": [],
+    "status": "unreachable"
+  },
+  {
+    "id": "ntv",
+    "name": "NTV",
+    "resolutions": [
+      1080,
+      720,
+      480,
+      360
+    ],
+    "status": "playlist_ok"
+  }
+]
