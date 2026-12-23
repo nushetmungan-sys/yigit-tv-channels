@@ -104,7 +104,8 @@
       "name": "TRT Müzik",
       "type": "hls",
       "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
-      "quality": "max"
+      "quality": "max",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/4/47/TRT_M%C3%BCzik.svg"
     }
   ]
 }
