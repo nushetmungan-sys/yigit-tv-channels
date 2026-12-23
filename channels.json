@@ -62,14 +62,42 @@
       "name": "Kanal D",
       "type": "hls",
       "url": "https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3",
-      "quality": "max"
+      "quality": "max",
+      "sources": [
+        {
+          "type": "page",
+          "url": "https://www.kanald.com.tr/canli-yayin/",
+          "host": "demiroren.daioncdn.net",
+          "path": "/kanald/kanald.m3u8"
+        },
+        {
+          "type": "page",
+          "url": "https://www.kanald.com.tr/canli-yayin/",
+          "host": "kdlive.duhnet.tv",
+          "path": "/S2/HLS_LIVE/kanalddainp/playlist.m3u8"
+        }
+      ]
     },
     {
       "id": "showtv",
       "name": "Show TV",
       "type": "hls",
       "url": "https://ciner.daioncdn.net/showtv/showtv.m3u8?ce=3&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558",
-      "quality": "max"
+      "quality": "max",
+      "sources": [
+        {
+          "type": "page",
+          "url": "https://www.showtv.com.tr/canli-yayin/",
+          "host": "ciner.daioncdn.net",
+          "path": "/showtv/showtv.m3u8"
+        },
+        {
+          "type": "page",
+          "url": "https://www.showtv.com.tr/canli-yayin/",
+          "host": "ciner-erstreamer-live.ercdn.net",
+          "path": "/hls/showtv/index.m3u8"
+        }
+      ]
     },
     {
       "id": "startv",
