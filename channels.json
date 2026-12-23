@@ -98,6 +98,13 @@
       "type": "hls",
       "url": "https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web",
       "quality": "max"
+    },
+    {
+      "id": "trt-muzik",
+      "name": "TRT Müzik",
+      "type": "hls",
+      "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
+      "quality": "max"
     }
   ]
 }
