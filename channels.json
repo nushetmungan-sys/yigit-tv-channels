@@ -6,98 +6,98 @@
       "name": "NOW",
       "type": "resolver",
       "url": "https://www.nowtv.com.tr/canli-yayin",
-      "quality": 1080
+      "quality": "max"
     },
     {
       "id": "tv8",
       "name": "TV8",
       "type": "resolver",
       "url": "https://www.tv8.com.tr/canli-yayin",
-      "quality": 1080
+      "quality": "max"
     },
     {
       "id": "minika-cocuk",
       "name": "Minika Çocuk",
       "type": "hls",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8",
-      "quality": 1080
+      "quality": "max"
     },
     {
       "id": "minika-go",
       "name": "Minika GO",
       "type": "hls",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8",
-      "quality": 1080
+      "quality": "max"
     },
     {
       "id": "trt-diyanet-cocuk",
       "name": "TRT Diyanet Çocuk",
       "type": "hls",
       "url": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8",
-      "quality": 1080
+      "quality": "max"
     },
     {
       "id": "trt-cocuk",
       "name": "TRT Çocuk",
       "type": "hls",
       "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
-      "quality": 1080
+      "quality": "max"
     },
     {
       "id": "trt1",
       "name": "TRT 1",
       "type": "hls",
       "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
-      "quality": 1080
+      "quality": "max"
     },
     {
       "id": "atv",
       "name": "ATV",
       "type": "hls",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8",
-      "quality": 1080
+      "quality": "max"
     },
     {
       "id": "kanald",
       "name": "Kanal D",
       "type": "hls",
       "url": "https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3",
-      "quality": 1080
+      "quality": "max"
     },
     {
       "id": "showtv",
       "name": "Show TV",
       "type": "hls",
       "url": "https://ciner.daioncdn.net/showtv/showtv.m3u8?ce=3&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558",
-      "quality": 1080
+      "quality": "max"
     },
     {
       "id": "startv",
       "name": "Star TV",
       "type": "hls",
       "url": "https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3",
-      "quality": 1080
+      "quality": "max"
     },
     {
       "id": "trt-haber",
       "name": "TRT Haber",
       "type": "hls",
       "url": "https://tv-trthaber.medya.trt.com.tr/master.m3u8",
-      "quality": 1080
+      "quality": "max"
     },
     {
       "id": "cnn-turk",
       "name": "CNN Türk",
       "type": "hls",
       "url": "https://live.duhnet.tv/S2/HLS_LIVE/cnnturknp/playlist.m3u8",
-      "quality": 1080
+      "quality": "max"
     },
     {
       "id": "ntv",
       "name": "NTV",
       "type": "hls",
       "url": "https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web",
-      "quality": 1080
+      "quality": "max"
     }
   ]
 }
