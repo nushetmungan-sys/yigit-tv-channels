@@ -62,21 +62,7 @@
       "name": "Kanal D",
       "type": "hls",
       "url": "https://demiroren.daioncdn.net/kanald/kanald_1080p.m3u8?app=kanald_web&ce=3",
-      "quality": "max",
-      "sources": [
-        {
-          "type": "page",
-          "url": "https://www.kanald.com.tr/canli-yayin/",
-          "host": "demiroren.daioncdn.net",
-          "path": "/kanald/kanald.m3u8"
-        },
-        {
-          "type": "page",
-          "url": "https://www.kanald.com.tr/canli-yayin/",
-          "host": "kdlive.duhnet.tv",
-          "path": "/S2/HLS_LIVE/kanalddainp/playlist.m3u8"
-        }
-      ]
+      "quality": "max"
     },
     {
       "id": "showtv",
