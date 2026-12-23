@@ -50,8 +50,14 @@
   {
     "id": "trt-cocuk",
     "name": "TRT Çocuk",
-    "resolutions": [],
-    "status": "http_403"
+    "resolutions": [
+      1440,
+      1080,
+      720,
+      480,
+      360
+    ],
+    "status": "playlist_ok"
   },
   {
     "id": "trt1",
@@ -68,23 +74,13 @@
   {
     "id": "atv",
     "name": "ATV",
-    "resolutions": [
-      1080,
-      720,
-      480,
-      360
-    ],
-    "status": "playlist_ok"
+    "resolutions": [],
+    "status": "unreachable"
   },
   {
     "id": "kanald",
     "name": "Kanal D",
-    "resolutions": [
-      1080,
-      720,
-      480,
-      360
-    ],
+    "resolutions": [],
     "status": "playlist_ok"
   },
   {
