@@ -138,5 +138,17 @@
       360
     ],
     "status": "playlist_ok"
+  },
+  {
+    "id": "trt-muzik",
+    "name": "TRT Müzik",
+    "resolutions": [
+      1440,
+      1080,
+      720,
+      480,
+      360
+    ],
+    "status": "playlist_ok"
   }
 ]
