@@ -74,8 +74,13 @@
   {
     "id": "atv",
     "name": "ATV",
-    "resolutions": [],
-    "status": "unreachable"
+    "resolutions": [
+      1080,
+      720,
+      480,
+      360
+    ],
+    "status": "playlist_ok"
   },
   {
     "id": "kanald",
