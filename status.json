@@ -126,7 +126,7 @@
     "id": "cnn-turk",
     "name": "CNN Türk",
     "resolutions": [],
-    "status": "unreachable"
+    "status": "http_403"
   },
   {
     "id": "ntv",
