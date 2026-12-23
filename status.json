@@ -62,8 +62,14 @@
   {
     "id": "trt1",
     "name": "TRT 1",
-    "resolutions": [],
-    "status": "http_403"
+    "resolutions": [
+      1440,
+      1080,
+      720,
+      480,
+      360
+    ],
+    "status": "playlist_ok"
   },
   {
     "id": "atv",
