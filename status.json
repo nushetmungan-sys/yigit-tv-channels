@@ -18,14 +18,22 @@
   {
     "id": "minika-cocuk",
     "name": "Minika Çocuk",
-    "resolutions": [],
-    "status": "http_502"
+    "resolutions": [
+      720,
+      480,
+      360
+    ],
+    "status": "playlist_ok"
   },
   {
     "id": "minika-go",
     "name": "Minika GO",
-    "resolutions": [],
-    "status": "http_502"
+    "resolutions": [
+      720,
+      480,
+      360
+    ],
+    "status": "playlist_ok"
   },
   {
     "id": "trt-diyanet-cocuk",
@@ -54,20 +62,19 @@
   {
     "id": "trt1",
     "name": "TRT 1",
+    "resolutions": [],
+    "status": "http_403"
+  },
+  {
+    "id": "atv",
+    "name": "ATV",
     "resolutions": [
-      1440,
       1080,
       720,
       480,
       360
     ],
     "status": "playlist_ok"
-  },
-  {
-    "id": "atv",
-    "name": "ATV",
-    "resolutions": [],
-    "status": "http_502"
   },
   {
     "id": "kanald",
