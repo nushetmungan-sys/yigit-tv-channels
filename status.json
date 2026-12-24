@@ -2,12 +2,8 @@
   {
     "id": "now",
     "name": "NOW",
-    "resolutions": [
-      720,
-      480,
-      360
-    ],
-    "status": "playlist_ok"
+    "resolutions": [],
+    "status": "http_401"
   },
   {
     "id": "tv8",
